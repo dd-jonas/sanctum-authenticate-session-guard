@@ -42,6 +42,12 @@ return [
             'driver' => 'session',
             'provider' => 'users',
         ],
+
+        // A second session guard on the same provider. This is the one Sanctum is told to use.
+        'spa' => [
+            'driver' => 'session',
+            'provider' => 'users',
+        ],
     ],
 
     /*
